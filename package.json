@@ -1,0 +1,20 @@
+{
+  "name": "dependabot-poc-app",
+  "version": "0.1.0",
+  "description": "Tiny Node.js app with deliberately old dependencies, used to make Dependabot open PRs (INFRA-4549 webhook simulation).",
+  "main": "src/server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "dayjs": "1.10.4",
+    "express": "4.17.1",
+    "lodash": "4.17.20"
+  }
+}

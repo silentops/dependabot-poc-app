@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # No cooldown on purpose: this sandbox should get PRs as soon as a check runs.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    open-pull-requests-limit: 10
