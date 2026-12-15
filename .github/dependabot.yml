@@ -1,8 +1,18 @@
 version: 2
 updates:
-  # No cooldown on purpose: this sandbox should get PRs as soon as a check runs.
+  # No cooldown on purpose: this sandbox should get npm PRs as soon as a check runs.
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "daily"
     open-pull-requests-limit: 10
+
+  # Workflow action pins (the INFRA-4549 scenario). The cooldown mirrors production:
+  # a release must be 7 days old before Dependabot proposes it.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
