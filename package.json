@@ -15,8 +15,8 @@
     "test:e2e": "node --test --test-concurrency=1 \"test/e2e/**/*.test.js\""
   },
   "dependencies": {
-    "dayjs": "1.10.4",
-    "express": "4.17.1",
-    "lodash": "4.17.20"
+    "dayjs": "1.8.36",
+    "express": "4.17.0",
+    "lodash": "4.17.19"
   }
 }
